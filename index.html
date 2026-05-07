@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escape de la Ciudad</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="ui">
+        <div id="mic-container"><div id="mic-bar"></div></div>
+        <div id="instructions">
+            CLICK PARA JUGAR<br>
+            MOVER: [W,A,S,D] | SALTAR: [ESPACIO] | AGACHAR: [SHIFT]<br>
+            CÁMARA: [V] | INTERACTUAR: [E]
+        </div>
+    </div>
+    <div id="scare-overlay" class="hidden"></div>
+
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+    <script type="module" src="main.js"></script>
+</body>
+</html>
